@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Just A Regular Minecraft Server</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+	<link rel="manifest" href="/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Spice&family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            font-family: "Oxygen", sans-serif;
+        }
+        .logo img {
+            max-width: 300px;
+        }
+        .tabs-content {
+            margin-top: 20px;
+        }
+        .instructions img {
+            max-width: 70%;
+            height: auto;
+        }
+        ol,ul {
+        	list-style-type: none;
+        	margin: 0;
+        	padding: 0;
+        }
+        ol>li {
+        	max-width: 80%;
+        	margin: 0 auto;
+        }
+        .discord-icon {
+            font-size: 48px;
+        }
+        .titleText {
+            font-family: "Bungee Spice", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 64px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="logo mb-4">
+            <img src="jar mc 2.png" alt="JAR Logo">
+        </div>
+        
+        <h1 class="titleText">Just A Regular</h1>
+        <h2>Minecraft Server SEASON 2!</h2>
+        
+        <h2>Join now!</h2>
+        <!-- <h4>Register with: /register yourpassword yourpassword</h4> -->
+        <br>
+        <h3>Java: <strong>jar.fellaguy.in</strong></h3>
+        <h3>Bedrock: <strong>jar.fellaguy.in:30003</strong></h3>
+        
+        <a href="http://jar.fellaguy.in:30005" class="mb-1 btn btn-primary">View Map</a>
+        <a href="/serverSettings.html" class="mb-1 btn btn-info">Server Details</a>
+        <a href="/faq.html" class="mb-1 btn btn-light">FAQ</a>
+        <a href="/" class="mb-1 btn btn-secondary">Back to Home</a>
+
+        <h2 class="mt-5">Images are NOT up-to-date. If you see 1.21, it should be 1.21.11</h2>
+        
+        <div class="tabs-content mt-1">
+            <ul class="nav nav-tabs justify-content-center" id="myTab" role="tablist">
+                <li class="nav-item">
+                    <a class="nav-link active" id="fabric-tab" data-toggle="tab" href="#fabric" role="tab" aria-controls="fabric" aria-selected="false">Fabric (Modded Java)</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" id="vanilla-tab" data-toggle="tab" href="#vanilla" role="tab" aria-controls="vanilla" aria-selected="true">Vanilla (Java)</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" id="bedrock-tab" data-toggle="tab" href="#bedrock" role="tab" aria-controls="bedrock" aria-selected="false">Vanilla (Bedrock)</a>
+                </li>
+            </ul>
+            <div class="tab-content" id="myTabContent">
+                <div class="tab-pane fade show active" id="fabric" role="tabpanel" aria-labelledby="fabric-tab">
+                    <h3>Fabric (Modded Java) Instructions</h3>
+                    <ol class="instructions">
+                        <li>
+                            Step 1: Download and install <a href="https://www.java.com/en/download/manual.jsp">Java</a>
+                        </li>
+                        <li>Step 2 (Optional): Download the recommended mods or select the ones you want from <a href="https://drive.google.com/drive/folders/1AKMfNFIfQl9iKwHkFI-RKBdkRLpY7w-D?usp=sharing">here</a>
+                            <br>
+                            List of Mods Are (You can remove/replace any of them as you wish): 
+                            <ul>
+                                <li>BindCommands <span style="color: yellow;">[QoL]</span></li>
+                                <li>Bobby <span style="color: yellow;">[Performance / QoL]</span></li>
+                                <li>Continuity <span style="color: yellow;">[QoL]</span></li>
+                                <li>Farmer's Delight Refabricated <span style="color: green;">[QoL]</span></li>
+                                <li>Freecam <span style="color: green;">[QoL]</span></li>
+                                <li>Frostbyte's Improved Inventory <span style="color: green;">[Multiple QoL]</span></li>
+                                <li>Immediately Fast <span style="color: red;">[Performance]</span></li>
+                                <li>Iris Shaders <span style="color: yellow;">[Performance / QoL]</span></li>
+                                <li>Just Enough Items (JEI) <span style="color: green;">[QoL]</span></li>
+                                <li>Krypton <span style="color: red;">[Performance]</span></li>
+                                <li>Lamb Dynamic Lights <span style="color: green;">[QoL]</span></li>
+                                <li>Lithium <span style="color: red;">[Performance]</span></li>
+                                <li>MiniHUD <span style="color: green;">[QoL]</span></li>
+                                <li>Mod Menu <span style="color: yellow;">[Performance / QoL]</span></li>
+                                <li>Nether Coords <span style="color: green;">[QoL]</span></li>
+                                <li>Nvidium <span style="color: red;">[Performance for NVIDIA Graphic Card users only]</span></li>
+                                <li>Polymer - Quality of Life <span style="color: yellow;">[Performance / QoL]</span></li>
+                                <li>Replay Mod <span style="color: green;">[QoL]</span></li>
+                                <li>REPO Heads <span style="color: orange;">[Social / QoL]</span></li>
+                                <li>Simple Voice Chat <span style="color: orange;">[Social]</span></li>
+                                <li>Zoomify <span style="color: green;">[QoL]</span></li>
+                                <br>
+                                These mods are pre-requisites for the mods above. If you're removing mods, check to see what are required and what aren't.
+                                <br>
+                                <li>Entity Culling</li>
+                                <li>Fabric API</li>
+                                <li>Fabric Language Kotlin</li>
+                                <li>FerriteCore</li>
+                                <li>MaliLib</li>
+                                <li>Polymer</li>
+                                <li>Sodium</li>
+                                <li>YetAnotherConfigLib (YACL)</li>
+                            </ul>
+                        </li>
+                        <br>
+                        <li>
+                            Step 3: Download your preferred launcher and install Fabric Version 1.21.11
+                            <br>
+                            <div class="tabs-content" style="border: 1px solid white;">
+                                <ul class="nav nav-tabs justify-content-center" id="myTab2" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" id="ml-tab" data-toggle="tab" href="#ml" role="tab" aria-controls="ml" aria-selected="true">Minecraft Launcher (if you own the game)</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" id="sk-tab" data-toggle="tab" href="#sk" role="tab" aria-controls="sk" aria-selected="false">SK Launcher (if you don't own the game)</a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content" id="myTab2Content">
+                                    <div class="tab-pane fade show active" id="ml" role="tabpanel" aria-labelledby="ml-tab">
+                                        <h3>Minecraft Launcher Fabric Instructions</h3>
+                                        <ol class="instructions">
+                                            <li>
+                                                1. <a href="https://www.minecraft.net/en-us/download">Download Minecraft Launcher</a> and install it
+                                                <br><img src="imgs/download1.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                2. After installing and signing into your account, download <a href="https://fabricmc.net/use/installer/">Fabric Installer</a>
+                                                <br><img src="imgs/fabdownload1.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                3. Close your Minecraft Launcher. Run the Fabric Installer. Make sure to select the "Client" tab, set the version to "1.21.11", and have "Create profile" checked, then click Install
+                                                <br><img src="imgs/fabdownload2.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                4. Open/Relaunch your Minecraft Launcher, and from the dropdown of Installations, you should now see "fabric-loader-1.21.11". Select it, and then click the "Installations" tab at the top.
+                                                <br><img src="imgs/fabml1.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                5. (Optional/Recommended for Mods) If you want to change your RAM, click the 3 dots icon to the right on the "fabric-loader-1.21.11" option, expand "More Options", and in "JVM Arguments" change the number (in the blue circle) to your desired RAM amount and click "Save". "4G" is 4GB of RAM.
+                                                <br><img src="imgs/fabml2.png" alt="">
+                                                <br><img src="imgs/fabml4.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                6. On the "fabric-loader-1.21.11" option, click the folder icon. Your ".minecraft" folder should have opened. Inside your ".minecraft" folder, you should have a folder called "mods". If you don't have one, create it. Now open your "mods" folder, and paste in the mods you want to use that was downloaded from Step 2.
+                                                <br><img src="imgs/fabml3.png" alt="">
+                                                <br><img src="imgs/fabml5.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                7. You can now close the folder, go back to the "Play" tab in the launcher, and then click "PLAY"
+                                                <br><img src="imgs/fabml6.png" alt="">
+                                            </li>
+                                        </ol>
+                                    </div>
+                                    <div class="tab-pane fade" id="sk" role="tabpanel" aria-labelledby="sk-tab">
+                                        <h3>SK Launcher Fabric Instructions</h3>
+                                        <ol class="instructions">
+                                            <li>
+                                                1. <a href="https://skmedix.pl/downloads">Download SK Launcher</a> and open it
+                                                <br><img src="imgs/download2.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                2. After opening, click "Switch to offline mode"
+                                                <br><img src="imgs/sk1.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                3. Enter the Username you wish to have on the server and click "Login offline"
+                                                <br><img src="imgs/sk2.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                4. Click the "+" button next to Installations Manager
+                                                <br><img src="imgs/sk3.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                5. Set the name to 1.21.11. Make sure to set the Version to Fabric 1.21.11 or newer. If you want to change your RAM usage from 4GB to another amount, open the Maximum Memort (RAM) dropdown and select the preferred amount. (see blue circle). Make sure to click "Save" when finished.
+                                                <br><img src="imgs/fabsk1.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                6. Select 1.21.11 in the Installations section, then click "PLAY"
+                                                <br><img src="imgs/fabsk2.png" alt="">
+                                            </li>
+                                        </ol>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <br>
+                        <li>
+                            Step 4: Click Multiplayer, then Add Server, and put in the Server Address as "jar.fellaguy.in"
+                            <br><img src="imgs/join1.png" alt="">
+                        </li>
+                        <br>
+                        <li>
+                            Step 5: Once the server shows up, click "Join Server"
+                            <br><img src="imgs/join2.png" alt="">
+                        </li>
+                        <br>
+                        <!-- <li>
+                            Step 6: When you get into the server, you will need to login. You need to type "/l [password]" or "/login [password]" and then you will be authenticated. The server password should only be shared with trusted people to allow them into the server. Malicious users will get banned, and those responsible for adding them will have consequences too.
+                            <br><img src="imgs/join3.png" alt="">
+                            <br>After Authentication
+                            <br><img src="imgs/join4.png" alt="">
+                        </li> -->
+                        <!-- <li>
+                            Step 7: Go into your Pause Menu > Options > Controls > Key Binds, and go through the list to see if there are any conflicts with your Mods (they should be highlighted in red). You can change the ones you want to fix or unbind it by click on it and pressing Escape. An example is the "M" button is used for "Mute" in voice chat, and for the world map. I usually unbind Mute. You can always mute by pressing "V" and clicking Mute.
+                        </li> -->
+                    </ol>
+                </div>
+                <div class="tab-pane fade" id="vanilla" role="tabpanel" aria-labelledby="vanilla-tab">
+                    <h3>Vanilla (Java) Instructions</h3>
+                    <ol class="instructions">
+                        <li>
+                            Step 1: Download and install <a href="https://www.java.com/en/download/manual.jsp">Java</a>
+                        </li>
+                        <li>
+                            Step 2: Download your preferred launcher and install version 1.21.11
+                            <br>
+                            <div class="tabs-content" style="border: 1px solid white;">
+                                <ul class="nav nav-tabs justify-content-center" id="myTab2" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" id="ml-tab" data-toggle="tab" href="#ml" role="tab" aria-controls="ml" aria-selected="true">Minecraft Launcher (if you own the game)</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" id="sk-tab" data-toggle="tab" href="#sk" role="tab" aria-controls="sk" aria-selected="false">SK Launcher (if you don't own the game)</a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content" id="myTab2Content">
+                                    <div class="tab-pane fade show active" id="ml" role="tabpanel" aria-labelledby="ml-tab">
+                                        <h3>Minecraft Launcher Instructions</h3>
+                                        <ol class="instructions">
+                                            <li>
+                                                1. <a href="https://www.minecraft.net/en-us/download">Download Minecraft Launcher</a> and install it
+                                                <br><img src="imgs/download1.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                2. After installing and signing into your account, click Installations
+                                                <br><img src="imgs/ml1.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                3. Click New Installation
+                                                <br><img src="imgs/ml2.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                4. Set the name to 1.21.11. Make sure to set the Version to 1.21.11. If you want to set more than 2GB of RAM to your game, expand More Options, change the "2G" to another value like "4G" for 4GB (see blue circle). Make sure to click "Save" when finished.
+                                                <br><img src="imgs/ml3.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                5. Go back to the "Play" tab, select the correct version from the dropdown list, and then click "PLAY"
+                                                <br><img src="imgs/ml4.png" alt="">
+                                            </li>
+                                        </ol>
+                                    </div>
+                                    <div class="tab-pane fade" id="sk" role="tabpanel" aria-labelledby="sk-tab">
+                                        <h3>SK Launcher Instructions</h3>
+                                        <ol class="instructions">
+                                            <li>
+                                                1. <a href="https://skmedix.pl/downloads">Download SK Launcher</a> and open it
+                                                <br><img src="imgs/download2.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                2. After opening, click "Switch to offline mode"
+                                                <br><img src="imgs/sk1.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                3. Enter the Username you wish to have on the server and click "Login offline"
+                                                <br><img src="imgs/sk2.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                4. Click the "+" button next to Installations Manager
+                                                <br><img src="imgs/sk3.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                5. Set the name to 1.21.11. Make sure to set the Version to Vanilla Release 1.21.11. If you want to change your RAM usage from 4GB to another amount, open the Maximum Memort (RAM) dropdown and select the preferred amount. (see blue circle). Make sure to click "Save" when finished.
+                                                <br><img src="imgs/sk4.png" alt="">
+                                            </li>
+                                            <br>
+                                            <li>
+                                                6. Select 1.21.11 in the Installations section, then click "PLAY"
+                                                <br><img src="imgs/sk5.png" alt="">
+                                            </li>
+                                        </ol>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <br>
+                        <li>
+                            Step 3: Click Multiplayer, then Add Server, and put in the Server Address as "fellaguy.in:30000"
+                            <br><img src="imgs/join1.png" alt="">
+                        </li>
+                        <br>
+                        <li>
+                            Step 4: Once the server shows up, click "Join Server"
+                            <br><img src="imgs/join2.png" alt="">
+                        </li>
+                        <br>
+                        <!-- <li>
+                            Step 5: When you get into the server, you will need to login. You need to type "/l [password]" or "/login [password]" and then you will be authenticated. The server password should only be shared with trusted people to allow them into the server. Malicious users will get banned, and those responsible for adding them will have consequences too.
+                            <br><img src="imgs/join3.png" alt="">
+                            <br>After Authentication
+                            <br><img src="imgs/join4.png" alt="">
+                        </li> -->
+                    </ol>
+                </div>
+                <div class="tab-pane fade" id="bedrock" role="tabpanel" aria-labelledby="bedrock-tab">
+                    <h3>Vanilla (Bedrock) Instructions</h3>
+                    <ol class="instructions">
+                        <li>
+                            Step 1: Make sure you have version 1.21.11 installed and open the game.
+                        </li>
+                        <li>
+                            Step 2: Connect to the server using "jar.fellaguy.in" and if that does not work, try "jar.fellaguy.in:30003"
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+        <br>
+        <h1>And you're ready to play!</h1>
+        
+        <footer class="mt-5">
+            <a href="https://discord.gg/RmJrrVu2Hx" class="discord-icon">
+                <i class="fab fa-discord"></i> Join
+            </a>
+            <p>Contact <strong>fella_guy</strong> for any additional assistance</p>
+        </footer>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

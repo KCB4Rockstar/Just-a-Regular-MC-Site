@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Just A Regular Minecraft Server</title>
+	<link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+	<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+	<link rel="manifest" href="/site.webmanifest">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Bungee+Spice&family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+	<style>
+		body {
+			background-color: #333;
+			color: #fff;
+			text-align: center;
+			font-family: "Oxygen", sans-serif;
+		}
+		.logo img {
+			max-width: 300px;
+		}
+		.discord-icon {
+			font-size: 48px;
+		}
+		td {
+			border: 1px solid white;
+		}
+		#records tr td:nth-child(3n):not(:empty), tr td:nth-child(4n):not(:empty) {
+			background: #28a745;
+		}
+		.modTitle{
+			background: #007bff;
+			color: #fff;
+			font-weight: bold;
+		}
+		.modTitle a{
+			color: white;
+			text-decoration: underline;
+		}
+		.modTitle a:hover{
+			text-decoration: none;
+			color: purple;
+		}
+		.titleText {
+			font-family: "Bungee Spice", sans-serif;
+			font-weight: 400;
+			font-style: normal;
+			font-size: 64px;
+		}
+		ol,ul {
+			list-style-type: none;
+			margin: 0;
+			padding: 0;
+		}
+		.completed{
+			background: #28a745;
+		}
+	</style>
+</head>
+<body>
+	<div class="container-fluid">
+		<div class="logo mb-4">
+			<img src="jar mc 2.png" alt="JAR Logo">
+		</div>
+		
+		<h1 class="titleText">Just A Regular</h1>
+		<h2>Minecraft Server SEASON 2!</h2>
+		
+		<h2>Join now!</h2>
+		<!-- <h4>Register with: /register yourpassword yourpassword</h4> -->
+		<br>
+		<h3>Java: <strong>jar.fellaguy.in</strong></h3>
+		<h3>Bedrock: <strong>jar.fellaguy.in:30003</strong></h3>
+		
+		<a href="http://jar.fellaguy.in:30005" class="mb-1 btn btn-primary">View Map</a>
+		<a href="/instructions.html" class="mb-1 btn btn-warning">Instructions to Join</a>
+		<a href="/serverSettings.html" class="mb-1 btn btn-info">Server Details</a>
+		<a href="/faq.html" class="mb-1 btn btn-light">FAQ</a>
+		<br><br>
+		<div class="container">
+            <h2>Rules</h2>
+            <ol>
+                <li>No griefing, but mild trolling is allowed if you know the person can take it.</li>
+                <li>Don't go randomly, or immediately killing. Keep it civil, and communicate before resorting to combat.</li>
+                <li>Don't abuse Freecam. Use it for builds and screenshots, but not for privacy invasion, walling, and x-raying.</li>
+                <li>No bullying unless it's among friends and they accept it.</li>
+                <li>Play fair. No cheating or exploits.</li>
+                <li>Keep the dragon egg in a chest in the end for others to get the achievement/advancement.</li>
+                <li>Give everyone enough space. If you're gonna do something near someone's <br>base or they marked it as reserved, ask for their permission.</li>
+            </ol>
+        </div>
+
+		<!-- <div class="container mt-5">
+			<h2>Milestone Challenges</h2>
+
+			<p>Milestones unlock new additions to the server, like new blocks, tools, weapons, enchantments, mechanics, and more.</p>
+			<p>Milestones are completed using the given information below and the Explorer Records. Completion requirements are server-wide, not individual, unless specified.</p>
+			<p><b>Tracking of this is manually done so if you fail to inform an Admin or record proof (video, screenshots, and/or map presence), completions cannot be accepted beyond reasonable doubt.</b></p>
+			<p style="font-style: italic;">Note: Milestone requirements and rewards are not set in stone, and may be altered if there are compatibility issues, performance issues, or broken/overpowered.</p>
+
+			<table class="table table-dark mt-2">
+				<tbody>
+					<tr class="completed">
+						<td>
+							<b>Milestone 1</b><br>
+							Complete 5 unique dungeons
+						</td>
+						<td>
+							Player Sleep Percentage changed from 20% to 0%
+						</td>
+					</tr>
+					<tr class="completed">
+						<td>
+							<b>Milestone 2</b><br>
+							Complete 10 unique dungeons
+						</td>
+						<td>
+							Item despawn time increased to 10 minutes from 5 minutes
+						</td>
+					</tr>
+					<tr class="completed">
+						<td>
+							<b>Milestone 3</b><br>
+							Complete 15 unique dungeons
+						</td>
+						<td>
+							Vanilla Refresh Added (Day Counter, Mob Health Display, Drop Ladder, More Animations, and much more)
+						</td>
+					</tr>
+					<tr class="completed">
+						<td>
+							<b>Milestone 4</b><br>
+							Complete 20 unique dungeons
+						</td>
+						<td>
+							Perfect Accuracy - No random offset of your projectiles <br><br>
+							No Shield Delay - No delay from holding up your shield <br><br>
+							New Tools - Hammer, Excavator, Saw, Vein Hammer <br><br>
+							New Enchantments - 130+ for all weapons, armour, and most tools
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<b>Milestone 5</b><br>
+							Complete 30 unique dungeons
+						</td>
+						<td>
+							PolyDecorations - New Furniture and Decorations <br><br>
+							Fishing101 - Tons of new aquatic life, new foods, ingredients. Fish are biome specific, weather specific, height specific, and time of day. <br><br>
+							Toms Server Additions: Concrete! - 16 new concrete brick blocks. <br><br>
+							Toms Server Additions: Stone! - Adds new stone blocks such as granite, diorite and dripstone bricks and more and a completely new stone type, Limestone. <br><br>
+							Toms Server Additions: Planks! - Adds chiseled and vertical planks of every wood type. <br><br>
+							Server Backpacks! - Several sized backpacks allowing you to carry more items with yourself.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<b>Milestone 6</b><br>
+							Complete 35 unique dungeons
+						</td>
+						<td>
+							Tool Trims - Put trims on your weapons and tools (over 1200 combinations) <br><br>
+							Armored Elytra - Elytra and Chestplate as one item. <br><br>
+							Increased Enchantment Limits I - Server members vote on 2 enchantments to increase the max level of. <br><br>
+							Stacks Are Stacks - Shulker Boxes, Totems, Enchanted Books and Potions all stack to 64. <br><br>
+							Leashable Players - Ruin your friendships by tying a player to yourself and pulling them. <br><br>
+							Infinity and Mending - Combine Infinity and Mending enchantments. <br><br>
+							Borukva Food - Expands the culinary experience by introducing a variety of new crops, foods, cooking tools, and more.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<b>Milestone 7</b><br>
+							Complete 40 unique dungeons
+						</td>
+						<td>
+							Lenient Death I - Makes dying more forgiving by letting you keep certain items. (Chestplate, Sword and randomly selected items) <br><br>
+							Forgiving Void - When you fall into the void, you come back out from the sky. You will only survive the landing if you were at full health. (at least your items don't fall into the void :)) <br><br>
+							Healing Campfires - Players and passive mods within range receive the regeneration effect. <br><br>
+							Inventory Totem - Totem of Undying works once you have it in your inventory. You don't need it held. <br><br>
+							Spellbound Weapons - New weapons that enhances fighting. (Weapon types like Dagger, Hammer, Wand, Staff, Blade, Bow, Crossbow, and more)
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<b>Milestone 8</b><br>
+							Complete 50 unique dungeons
+						</td>
+						<td>
+							Lenient Death II - Makes dying more forgiving by letting you keep certain items. (Chestplate, Boots, Sword, Shield and randomly selected items) <br><br>
+							Minions - Minions can gather resources for you automatically. Get XP per item when claiming. Upgrade Minions for faster time between next move and more storage. <br><br>
+							PolyFactory - A tech mod that adds grinders, presses, mixers, conveyors, and more to compact, process, transport and sort. <br><br>
+							Better Pets - New unique pets that can help with their perks and abilities, and follow you around. <br><br>
+							Effective Invisibility - The invisibility status turns mobs detection range to 0 no matter the conditions. <br><br>
+							Toms Mobs - New mobs like snakes, capybaras, butterflies, penguins, elephants, and much more. (some even rideable)
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<b>Milestone 9</b><br>
+							Complete 60 unique dungeons
+						</td>
+						<td>
+							Lenient Death III - Makes dying more forgiving by letting you keep certain items. (Chestplate, Leggings, Boots, Sword, Shield, Shovel, Axe, and randomly selected items) <br><br>
+							Click Opener Continued! - Use Shulkerboxes, Enchanting Tables, Anvils and Crafting Tables from your inventory. <br><br>
+							Nemo's Better Mending - Repair your mending items without having to equip them. <br><br>
+							Smaller Nether Portals - Smaller Nether portals can be made (1x2, 1x3 and 2x2). <br><br>
+							Beacon Waypoints - Teleport to different locations using beacons and /warp <br><br>
+							Infinite Trading - Villagers have no trade limit <br><br>
+							FastRTP - Teleport to a random location within the world border. <br><br>
+							Increased Enchantment Limits II - Server members vote on 2 enchantments to increase the max level of.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<b>Milestone 10</b><br>
+							Complete 70 unique dungeons
+						</td>
+						<td>
+							Lenient Death IV - Makes dying more forgiving by letting you keep certain items. (Helmet, Chestplate, Leggings, Boots, Sword, Shield, Shovel, Axe, Pickaxe, Elytra, and randomly selected items) <br><br>
+							Always a Wither Skull - Wither Skeletons always drop their skull on death. <br><br>
+							Roguelike Dungeons - Large procedurally generated structures with randomized loot. <br><br>
+							Dungeons and Taverns - Adds dungeons, taverns and other structures. <br><br>
+							Underground Bunkers - Bunkers hidden within. <br><br>
+							YUNG's Better Dungeons - A complete redesign of Minecraft's dungeons! <br><br>
+							When Dungeons Arise: Seven Seas - Elegant and likely hostile vessels lost in the seven seas... <br><br>
+							Luki's Grand Capitals - Rebuilt vanilla villages and illager structures to breathe new life into your world! <br><br>
+							Increased Enchantment Limits III - Server members vote on 3 enchantments to increase the max level of. <br><br>
+							World Border Increased - World Border increased from 25000 to 40000. <br><br>
+							More to add soon...
+						</td>
+					</tr>
+				</tbody>
+			</table>
+		</div> -->
+
+		<!-- <div class="container mt-5">
+			<h2>Explorer Records</h2>
+
+			<p>This table represents all the players who first discovered a hostile dungeon or special structure, and who completed it.</p>
+			<p>This marks history along the server, and the more that are completed, the more milestones will be completed.</p>
+			<p>Completing a dungeon requires looting and destroying at least 80% of the spawners and loot.</p>
+			<p>Only hostile dungeons count towards Milestones. If any dungeons on this list are not hostile, it will be removed from the list.</p>
+			<p><b>Tracking of this is manually done so if you fail to inform an Admin or record proof (video, screenshots, and/or map presence), completions cannot be accepted beyond reasonable doubt.</b></p>
+
+			<div id="userSummary"></div>
+
+			<h2 id="numCompleted"></h2>
+			<table id="records" class="table table-dark mt-2">
+				<tr>
+					<th>All Dungeons</td>
+					<th>Discovered By</td>
+					<th>Completed?</td>
+					<th>First Completed By</td>
+				</tr>
+				<tr class="modTitle">
+					<td colspan="4">
+						When Dungeons Arise <br>
+						<a href="https://modrinth.com/mod/when-dungeons-arise">Modrinth</a> <br>
+						<a href="https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise">Curseforge</a>
+					</td>
+				</tr>
+				<tr>
+					<td>Abandoned Temple</td>
+					<td>FaddahBlacks</td>
+					<td>TBD</td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Aviary</td>
+					<td>fella_guy</td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Bandit Towers</td>
+					<td>FaddahBlacks</td>
+					<td>TBD</td>
+					<td>FaddahBlacks, TyeTTR</td>
+				</tr>
+				<tr>
+					<td>Bandit Village</td>
+					<td>FaddahBlacks</td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Bathhouse</td>
+					<td>TBD</td>
+					<td>Yes</td>
+					<td>Bideshi, ColdRulez, FaddahBlacks, ipvg, TyeTTR</td>
+				</tr>
+				<tr>
+					<td>Ceryneian Hind</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Coliseum</td>
+					<td>Primussigma</td>
+					<td>Yes</td>
+					<td>fella_guy, Primussigma</td>
+				</tr>
+				<tr>
+					<td>Fishing Hut</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Foundry</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Greenwood Pub</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Heavenly Challenger</td>
+					<td>Primussigma</td>
+					<td>Yes</td>
+					<td>fella_guy, TyeTTR</td>
+				</tr>
+				<tr>
+					<td>Heavenly Conqueror</td>
+					<td>fella_guy</td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Heavenly Rider</td>
+					<td>FaddahBlacks</td>
+					<td>Yes</td>
+					<td>fella_guy</td>
+				</tr>
+				<tr>
+					<td>Illager Campsite</td>
+					<td>FaddahBlacks</td>
+					<td>Yes</td>
+					<td>fella_guy, Primussigma</td>
+				</tr>
+				<tr>
+					<td>Illager Fort</td>
+					<td>fella_guy</td>
+					<td>Yes</td>
+					<td>fella_guy</td>
+				</tr>
+				<tr>
+					<td>Illager Windmill</td>
+					<td>Drivajay</td>
+					<td>Yes</td>
+					<td>fella_guy</td>
+				</tr>
+				<tr>
+					<td>Illager Corsair</td>
+					<td>Primussigma</td>
+					<td>Yes</td>
+					<td>fella_guy, Primussigma</td>
+				</tr>
+				<tr>
+					<td>Illager Galley</td>
+					<td>Primussigma</td>
+					<td>Yes</td>
+					<td>TBD</td>
+				</tr>
+				<tr>
+					<td>Infested Temple</td>
+					<td>Primussigma</td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Jungle Tree House</td>
+					<td>FaddahBlacks</td>
+					<td>Yes</td>
+					<td>fella_guy, Primussigma</td>
+				</tr>
+				<tr>
+					<td>Keep Kayra</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Lighthouse</td>
+					<td>Drivajay</td>
+					<td>Yes</td>
+					<td>Drivajay</td>
+				</tr>
+				<tr>
+					<td>Merchant Campsite</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Mechanical Nest</td>
+					<td>Primussigma</td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Mining System</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Monastery</td>
+					<td>fella_guy, Unicronomega</td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Mushroom House</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Mushroom Mines</td>
+					<td>Primussigma</td>
+					<td>Yes</td>
+					<td>fella_guy, Unicronomega</td>
+				</tr>
+				<tr>
+					<td>Mushroom Village</td>
+					<td>Cing</td>
+					<td>Yes</td>
+					<td>Cing</td>
+				</tr>
+				<tr>
+					<td>Plague Asylum</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Scorched Mines</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Shiraz Palace</td>
+					<td>fella_guy</td>
+					<td>Yes</td>
+					<td>ColdRulez, FaddahBlacks, fella_guy, TyeTTR, TBD</td>
+				</tr>
+				<tr>
+					<td>Small Blimp</td>
+					<td>fella_guy</td>
+					<td>Yes</td>
+					<td>fella_guy</td>
+				</tr>
+				<tr>
+					<td>Thornborn Towers</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Typhon</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Undead Pirate Ship</td>
+					<td>Primussigma</td>
+					<td>Yes</td>
+					<td>fella_guy, Primussigma</td>
+				</tr>
+				<tr>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr class="modTitle">
+					<td colspan="4">
+						Incendium <br>
+						<a href="https://modrinth.com/mod/incendium">Modrinth</a> <br>
+						<a href="https://stardustlabs.miraheze.org/wiki/Incendium">Wiki</a>
+					</td>
+				</tr>
+				<tr>
+					<td>Forbidden Castle</td>
+					<td>fella_guy</td>
+					<td>Yes</td>
+					<td>fella_guy</td>
+				</tr>
+				<tr>
+					<td>Sanctum</td>
+					<td>TyeTTR, TBD</td>
+					<td>Yes</td>
+					<td>fella_guy</td>
+				</tr>
+				<tr>
+					<td>Infernal Altar</td>
+					<td>fella_guy</td>
+					<td>Yes</td>
+					<td>fella_guy</td>
+				</tr>
+				<tr>
+					<td>Ruined Lab</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Nether Reactor</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Abandoned Tower</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Quartz Kitchen</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Piglin Village</td>
+					<td>fella_guy</td>
+					<td>Yes</td>
+					<td>fella_guy</td>
+				</tr>
+				<tr>
+					<td>Pipeline</td>
+					<td>fella_guy</td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr class="modTitle">
+					<td colspan="4">Minecraft</td>
+				</tr>
+				<tr>
+					<td>Bastion Remnant</td>
+					<td></td>
+					<td>TBD</td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Stronghold</td>
+					<td>fella_guy</td>
+					<td>Yes</td>
+					<td>fella_guy</td>
+				</tr>
+				<tr>
+					<td>The End/End City</td>
+					<td>fella_guy</td>
+					<td>Yes</td>
+					<td>fella_guy</td>
+				</tr>
+				<tr>
+					<td>Nether Fortress</td>
+					<td>fella_guy</td>
+					<td>Yes</td>
+					<td>fella_guy</td>
+				</tr>
+				<tr>
+					<td>Trial Chamber (No Omen)</td>
+					<td>Bideshi</td>
+					<td>Yes</td>
+					<td>FaddahBlacks, fella_guy, TyeTTR</td>
+				</tr>
+				<tr>
+					<td>Trial Chamber (Bad Omen I)</td>
+					<td>-</td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Trial Chamber (Bad Omen II)</td>
+					<td>-</td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Trial Chamber (Bad Omen III)</td>
+					<td>-</td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Trial Chamber (Bad Omen IV)</td>
+					<td>-</td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Trial Chamber (Bad Omen V)</td>
+					<td>-</td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Ancient City</td>
+					<td>TBD</td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Woodland Mansion</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Ocean Monument</td>
+					<td>Primussigma</td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Witch Hut</td>
+					<td>Samara</td>
+					<td>Yes</td>
+					<td>Samara</td>
+				</tr>
+				<tr>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr class="modTitle">
+					<td colspan="4">
+						Towns and Towers <br>
+						<a href="https://modrinth.com/mod/towns-and-towers">Modrinth</a> <br>
+						<a href="https://imgur.com/a/towns-towers-structure-gallery-CCZbqMn">Structure Gallery - Imgur</a>
+					</td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Badlands</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Beach</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Birch Forest</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Desert</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Flower Forest</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Forest</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Grove</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Jungle</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Meadow</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Mushroom Fields</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Old Growth/Pine Taiga</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Savanna</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Snowy Beach</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Snowy Plains</td>
+					<td>fella_guy, Unicronomega</td>
+					<td>Yes</td>
+					<td>fella_guy, Unicronomega</td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Snowy Slopes</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Snowy Taiga</td>
+					<td>fella_guy, Primussigma</td>
+					<td>Yes</td>
+					<td>fella_guy, Primussigma</td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Sparse Jungle</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Sunflower Plains</td>
+					<td>Primussigma</td>
+					<td>TBD</td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Swamp</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Taiga</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Pillager Outpost - Wooded Badlands</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Ship - Pillager Galleon</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Special - Desert Temple Mimic</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr class="modTitle">
+					<td colspan="4">
+						Terralith
+					</td>
+				</tr>
+				<tr>
+					<td>Frosted Dungeon</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Witch Hut</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Desert Outpost</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+				<tr>
+					<td>Spire</td>
+					<td>fella_guy, Primussigma</td>
+					<td>Yes</td>
+					<td>fella_guy, Primussigma</td>
+				</tr>
+			</table>
+		</div> -->
+		
+		<footer class="mt-5">
+			<a href="https://discord.gg/RmJrrVu2Hx" class="discord-icon">
+				<i class="fab fa-discord"></i> Join
+			</a>
+			<p>Contact <strong>fella_guy</strong> for any additional assistance</p>
+		</footer>
+	</div>
+
+	<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+	<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+	<script>
+		let count = $('#records tr td:nth-child(3)').filter(function() {
+			return $(this).text().trim() === "Yes";
+		}).length;
+
+		$('#numCompleted').text(`${count} Completed`);
+
+		$(document).ready(function() {
+			let userStats = {};
+			let ignored = ["TBD", "-"];
+
+			// Loop through each row in the #records table
+			$('#records tr').each(function() {
+				// Get users from Discovered By and Completed First By columns
+				let discoveredBy = $(this).find('td:nth-child(2)').text().trim().split(',').map($.trim);
+				let completedFirstBy = $(this).find('td:nth-child(4)').text().trim().split(',').map($.trim);
+
+				// Update stats for Discovered By users
+				discoveredBy.forEach(function(user) {
+					if (user && !ignored.includes(user)) {
+						userStats[user] = userStats[user] || { discovered: 0, completedFirst: 0 };
+						userStats[user].discovered += 1;
+					}
+				});
+
+				// Update stats for Completed First By users
+				completedFirstBy.forEach(function(user) {
+					if (user && !ignored.includes(user)) {
+						userStats[user] = userStats[user] || { discovered: 0, completedFirst: 0 };
+						userStats[user].completedFirst += 1;
+					}
+				});
+			});
+
+			 // Sort users alphabetically, ignoring case
+			let sortedUsers = Object.keys(userStats).sort(function(a, b) {
+				return a.toLowerCase().localeCompare(b.toLowerCase());
+			});
+
+			// Sort users alphabetically and build the summary table
+			let summaryHtml = '<tr><th>Explorer</th><th>First Discovered</th><th>First Completed</th></tr>';
+			$.each(sortedUsers, function(_, user) {
+				summaryHtml += `<tr><td>${user}</td><td>${userStats[user].discovered}</td><td>${userStats[user].completedFirst}</td></tr>`;
+			});
+
+			// Inject the summary table into the element with id 'userSummary'
+			$('#userSummary').html('<table class="table table-dark mt-2">' + summaryHtml + '</table>');
+		});
+	</script>
+</body>
+</html>
