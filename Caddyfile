@@ -1,0 +1,23 @@
+# Serves the site's files in the image. App Deployer sets PORT and routes the site's hostname here (TLS is Cloudflare's).
+{
+	admin off
+	auto_https off
+}
+
+:{$PORT:8080} {
+	root * /srv
+	encode zstd gzip
+
+	# The deploy checks this answers with the version it deployed.
+	handle /healthz {
+		rewrite * /healthz.json
+		header Cache-Control no-store
+		file_server
+	}
+
+	# Plain pages: /faq also finds faq.html.
+	handle {
+		try_files {path} {path}.html
+		file_server
+	}
+}
