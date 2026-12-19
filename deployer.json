@@ -1,0 +1,16 @@
+{
+  "name": "JAR MC",
+  "key": "jar",
+  "description": "Just a Regular MC: the Minecraft server’s website. Static site served by Caddy.",
+  "components": [
+    {
+      "key": "jar",
+      "name": "JAR MC site",
+      "kind": "service",
+      "image": "ghcr.io/kcb4rockstar/jar",
+      "port": 8080,
+      "health": "/healthz",
+      "prefix": "web"
+    }
+  ]
+}
